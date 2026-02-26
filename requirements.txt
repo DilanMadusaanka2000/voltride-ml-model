@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+prophet
+pandas
+sqlalchemy
+pymysql
+sqlalchemy
